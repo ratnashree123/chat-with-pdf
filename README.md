@@ -1,6 +1,7 @@
 # Chat with your PDF
 
 Upload a PDF, ask questions, and get answers with page numbers (RAG).
+## 🚀 [Click here to try the live app](https://ratnashree-pdf-chat.streamlit.app)
 
 ## 1. Install Python
 Install Python 3.10 or newer from https://www.python.org/downloads/
